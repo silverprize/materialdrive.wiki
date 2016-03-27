@@ -1,7 +1,7 @@
-### Welcome to the Material Drive wiki
-목표는 커스텀 디렉티브없이 angular, angular-material, 써드파티 라이브러리로 구글드라이브를 따라하는 것
+## Welcome to the Material Drive wiki
+Goal is Material design Google Drive only using angular, angular-material, 3rd libraries without custom directives.
 
-About details
+## Table of contents
 - [Sign in](Sign-in)
 - [File navigation](File-navigation)
 - [File delete, copy, move](File-delete,-copy,-move)

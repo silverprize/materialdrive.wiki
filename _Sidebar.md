@@ -1,4 +1,4 @@
-[Home]()  
+[Home](Home)  
 - [Sign in](Sign-in)
 - [File navigation](File-navigation)
 - [File delete, copy, move](File-delete,-copy,-move)
