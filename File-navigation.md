@@ -8,7 +8,7 @@ First of all, start `/drive` path to the top and there is a sub path specified i
 * starred
 * trash
 
-And these three are all points to the root folder.
+All paths below refers to the root folder.
 * `/drive`
 * `/drive/mydrive`
 * `/drive/folder/{id of root folder}`
