@@ -1,5 +1,5 @@
 This page describes the router settings for the navigation file.  
-For a file or folder list directives structure describes at [List view / Grid view](List-view---Grid-view).  
+For a file or folder list directives structure describes at [List view / Grid view and infinite scroll](List-view---Grid-view-and-infinite-scroll).  
 
 First of all, start `/drive` path to the top and there is a sub path specified in accordance with the format of Google Drive.  
 * mydrive
