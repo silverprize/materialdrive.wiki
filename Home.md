@@ -8,5 +8,4 @@ Goal is Material design Google Drive only using angular, angular-material, 3rd l
 - [FAB for new document/folder and upload files](FAB-for-new-document-folder-and-upload-files)
 - [Incremental search](Incremental-search)
 - [Context menu](Context-menu)
-- [Infinite scroll](Infinite-scroll)
-- [List view / Grid view](List-view---Grid-view)
+- [List view / Grid view and infinite scroll](List-view---Grid-view-and-infinite-scroll)
