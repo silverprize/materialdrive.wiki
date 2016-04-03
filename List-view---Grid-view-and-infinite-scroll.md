@@ -12,7 +12,9 @@ Infinite scroll is based on `md-on-demand` mechanism of `md-virtual-repeat`.
 ```
 <div infinite-scroll>
   <div flex>
-    <md-grid-list></md-grid-list>
+    <md-grid-list>
+      <md-grid-tile ng-repeat></md-grid-tile>
+    </md-grid-list>
   </div>
 </div>
 ```
