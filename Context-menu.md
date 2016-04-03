@@ -6,5 +6,7 @@ Context menu is implemented by `mtd-context-menu`, `mtd-dropdown` custom directi
 ```
 <md-whiteframe>
   <md-button ng-repeat>
-    <md-icon>
+    <md-icon></md-icon>
+  </md-button>
+</md-whiteframe>
 ```
