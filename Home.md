@@ -1,5 +1,6 @@
 ## Welcome to the Material Drive wiki
-Goal is Material design Google Drive only using angular, angular-material, 3rd libraries without custom directives.
+The goal is to show what Material designed Google Drive using set of AngularJS.
+To create custom directive myself avoid as much as possible.
 
 ## Table of contents
 - [Sign in](Sign-in)
