@@ -1,5 +1,5 @@
 ## Welcome to the Material Drive wiki
-The goal is to show what Material designed Google Drive using set of AngularJS.
+The goal is to show what Material designed Google Drive using set of AngularJS.  
 To create custom directive myself avoid as much as possible.
 
 ## Table of contents
